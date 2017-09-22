@@ -14,4 +14,4 @@ These examples operate on the Data created by [createExampleData.js](../tree/mas
 
 #### Get all planets and count their moons, output as array, order by descending moon count
 
-[[moon-count-array-sort.png]]
+[[images/moon-count-array-sort.png]]
