@@ -1,6 +1,6 @@
 # Example Views 
 
-These examples operate on the Data created by [createExampleData.js](../tree/master/test/createExampleData.js)
+These examples operate on the Data created by [create-example-data.js](../tree/master/test/create-example-data.js)
 
 #### Get all moons and their planet in alphabetical order
 
