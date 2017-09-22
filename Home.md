@@ -1,3 +1,3 @@
 # Contents
 
-* [Example Views](Views.md)
+* [Example Views](Views)
