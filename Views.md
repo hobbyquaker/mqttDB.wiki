@@ -45,9 +45,7 @@ Reduce
 const out = {};
 
 result.forEach(moon => {
-    if (!out[moon.planet]) {
-        out[moon.planet] = {name: moon.name, diameter: moon.diameter}
-    } else if (moon.diameter > out[moon.planet].diameter) {
+    if (!out[moon.planet] || moon.diameter > out[moon.planet].diameter) {
         out[moon.planet] = {name: moon.name, diameter: moon.diameter}
     }
 });
