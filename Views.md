@@ -2,32 +2,24 @@
 
 These examples operate on the Data created by [create-example-data.js](../tree/master/test/create-example-data.js)
 
-#### Get all moons and their planet in alphabetical order
-
-[[images/planets-moons.png]]
-
-
-#### Get all planets and count their moons
+## Get all moons and their planet in alphabetical order
 
 Map
 ```javascript
 if (this.type === 'Moon') {
-  emit(this.planet)
+    emit({name: this.name, planet: this.planet})
 }
 ```
 
 Reduce
 ```javascript
-return result.reduce((acc, curr) => {
-  acc[curr] = (acc[curr] || 0) + 1
-  return acc
-}, {})
+return result.sort((a, b) => a.name.localeCompare(b.name))
 ```
 
-[[images/moon-count.png]]
+[[images/planets-moons.png]]
 
 
-#### Get the biggest moon of all planets
+## Get the biggest moon of all planets
 
 Map
 ```javascript
@@ -56,7 +48,27 @@ return out;
 [[images/moon-biggest.png]]
 
 
-#### Get all planets and count their moons, output as array, order by descending moon count
+## Get all planets and count their moons
+
+Map
+```javascript
+if (this.type === 'Moon') {
+  emit(this.planet)
+}
+```
+
+Reduce
+```javascript
+return result.reduce((acc, curr) => {
+  acc[curr] = (acc[curr] || 0) + 1
+  return acc
+}, {})
+```
+
+[[images/moon-count.png]]
+
+
+## Get all planets and count their moons, output as array, order by descending moon count
 
 Map
 ```javascript
