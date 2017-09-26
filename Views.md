@@ -58,4 +58,23 @@ return out;
 
 #### Get all planets and count their moons, output as array, order by descending moon count
 
+Map
+```javascript
+if (this.type === 'Moon') {
+    emit(this.planet)
+}
+```
+
+Reduce
+```javascript
+const count = result.reduce((acc, curr) => {
+    acc[curr] = (acc[curr] || 0) + 1
+    return acc
+}, {})
+
+return Object.keys(count)
+	.map(planet => ({planet, moons: count[planet]}))
+	.sort((a, b) => a.moons < b.moons)
+```
+
 [[images/moon-count-array-sort.png]]
