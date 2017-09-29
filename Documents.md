@@ -12,6 +12,9 @@ To create or overwrite a document with the id `hue/light/livingroom` you have to
 `{"type": "light", "name": "hue light livingroom"}`. As soon as the document was created the document itself is 
 published retained on the topic `db/doc/hue/lights/livingroom`.
 
+### Extend a document
+
+By publishing to `db/extend/<document-id>` the payload gets merged with the content of an existing document. Example: `doc1` is `{"type":"foo", "name": "bar"}`. After publishing `{"name": "moo", "bla": "blubb"}` on `db/extend/doc1` it will have the content `{"type":"foo", "name": "moo", "bla": "blubb"}`.
 
 ### Deletion of documents
 
