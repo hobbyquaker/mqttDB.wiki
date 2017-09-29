@@ -8,7 +8,7 @@
 * [WebUI](https://github.com/hobbyquaker/mqttDB/wiki/WebUI)
 * [Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents)
   * [Document IDs](https://github.com/hobbyquaker/mqttDB/wiki/Documents#ids)
-  * [Create Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents#create/overwrite-a-document)
+  * [Create or Overwrite Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents#create-or-overwrite-a-document)
   * [Delete Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents#deletion-of-documents)
   * [Internal Properties](https://github.com/hobbyquaker/mqttDB/wiki/Documents#internal-properties)
 * [Views](https://github.com/hobbyquaker/mqttDB/wiki/Views)
