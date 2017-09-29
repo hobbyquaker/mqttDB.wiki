@@ -1,5 +1,5 @@
 [[images/logo.png]]
 
-### Contents
+### Wiki Contents
 
 * [Example Views](Views)
