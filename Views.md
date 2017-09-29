@@ -6,7 +6,7 @@ With Views you can...
 * Extract data from your documents and present it in a specific order.
 * Make all sorts of calculations on the data in your documents.
 
-This is loosely inspired by CouchDB and MapReduce, but this is _not_ a _"real"_ MapReduce implementation - we're _not_ talking about "Big Data" here.
+This is loosely inspired by [CouchDB](http://couchdb.apache.org/) and [MapReduce](https://en.wikipedia.org/wiki/MapReduce), but this is _not_ a _"real"_ MapReduce implementation - we're _not_ talking about "Big Data" here.
 
 Views could also be described as something like the counterpart to the `SELECT ... WHERE ... GROUP BY ... ORDER BY ...` statements of a SQL Database.
 
