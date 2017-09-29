@@ -17,3 +17,15 @@ published retained on the topic `db/doc/hue/lights/livingroom`.
 
 To delete the document from the previous example just publish an empty string payload on `db/set/hue/lights/livingroom`. 
 
+
+### Internal properties
+
+These properties are set on all documents by _mqttDB_, they can't be changed or deleted.
+
+#### `_id`
+
+A documents id.
+
+#### `_rev`
+
+A documents revision. Just a counter that gets incremented on every change of the document.
