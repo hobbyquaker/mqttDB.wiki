@@ -1,4 +1,4 @@
-### Topics on which _mqttDB_ publishes
+## Topics on which _mqttDB_ publishes
 
 #### `db/connected`
 
@@ -16,7 +16,7 @@ All documents are published retained on these topics.
 
 All views are published retained on these topics.
 
-### Topics subscribed by _mqttDB_
+## Topics subscribed by _mqttDB_
 
 #### `db/set/<id>`
 
