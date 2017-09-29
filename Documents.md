@@ -27,8 +27,8 @@ These properties are set on all documents by _mqttDB_, they can't be changed or 
 
 #### `_id`
 
-A documents id.
+The documents id.
 
 #### `_rev`
 
-A documents revision. Just a counter that gets incremented on every change of the document.
+The documents revision. Just a counter that gets incremented on every change of the document.
