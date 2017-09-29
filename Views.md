@@ -8,7 +8,7 @@ With Views you can...
 
 This is loosely inspired by CouchDB and MapReduce, but this is _not_ a _"real"_ MapReduce implementation - we're _not_ talking about "Big Data" here.
 
-Views could be described as something like a counterpart to the `SELECT ... WHERE ... GROUP BY ... ORDER BY ...` statements of a SQL Database.
+Views could also be described as something like the counterpart to the `SELECT ... WHERE ... GROUP BY ... ORDER BY ...` statements of a SQL Database.
 
 
 ## Create Views
