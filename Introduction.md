@@ -14,9 +14,10 @@ It's intended to be used as a database for storing metadata in systems that use 
 One could ask "Why don't you just use CouchDB, MongoDB, Postgres, _you-name-it_, ...?"
 
 I built a lot of MQTT interfaces - let's call them _xy2mqtt_ - following the [mqtt-smarthome architectural proposal](). These interfaces are connecting a multitude of different devices to an MQTT broker and are the building blocks of my smart home automation system. In the past the system had no knowledge of the device types and there specific characteristics, there were just a bunch of MQTT topics that demand different payloads and values to control a device. 
-To be able to e.g. automatically create a user interface control these devices the need for some metadata arised, the system has to know which devices exist, what they can do, to which topics they are bound and what payloads values they expect. This metadata has to be stored somewhere, this is where _mqttDB_ comes in. Because I didn't want to extend the _xy2mqtt_ daemons by using another extra protocol for the database I decided to just stick to MQTT and create a database that fulfills my requirements in a more convenient way.
-
+To be able to e.g. automatically create a user interface for these devices the need for some metadata arose, the system has to know which devices exist, what they can do, which ui control fits to them, on which topics they are publishing/subscribing and what payloads and values they expect. This metadata has to be stored somewhere, this is where _mqttDB_ comes in. Because I didn't want to enlarge the _xy2mqtt_ daemons by using another extra protocol for the database I decided to just stick to MQTT, I think this approach is more simplistic and convenient for me. 
 
 ## What is special about mqttDB?
 
-The main difference to other databases is that a client does not have to explicitly query a document or view, the client just subscribes to the documents/views that are of interest and gets any updates are published by _mqttDB_ and reach the clients in a "push manner".
+The main difference to other databases is that a client does not have to explicitly query documents or views, the client just subscribes to the documents/views that are of interest an
+
+ any updates are published by _mqttDB_ and reach the clients in a "push manner".
