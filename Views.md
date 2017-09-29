@@ -35,7 +35,7 @@ You can delete a view by publishing an empty string on `db/query/<view-id>`.
 
 ## How Views are Composed
 
-If any change on the database happens all views are re-composed, so if you add another document with `"type": "light"` _mqttDB_ will immediately re-compose all views and then publish the updated views with the new member. 
+If any change on the database happens all views are re-composed, so - continuing the above example - if you add another document with `"type": "light"` _mqttDB_ will immediately re-compose all views and then publish the updated views with the new member. 
 
 The views are composed in separate worker processes, _mqttDB_ will spawn as many workers as CPU cores are available by default. 
 
