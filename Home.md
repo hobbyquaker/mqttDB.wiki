@@ -7,7 +7,7 @@
 * [WebUI](https://github.com/hobbyquaker/mqttDB/wiki/WebUI)
 * [Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents)
 * [Views](https://github.com/hobbyquaker/mqttDB/wiki/Views)
-  * [Example Views](Views#Example-Views)
+  * [Example Views](Views#example-views)
 * [Topic Reference](https://github.com/hobbyquaker/mqttDB/wiki/Topics)
 * [Performance](https://github.com/hobbyquaker/mqttDB/wiki/Performance)
 
