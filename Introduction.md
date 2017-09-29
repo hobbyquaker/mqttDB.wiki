@@ -2,7 +2,7 @@
 
 This is a NoSQL Database, to be precise: a JSON Document Store with MQTT interface, CouchDB/MapReduce inspired Views,
 implemented in Node.js. (Yeah, Buzzword Bingo! 🤠)
-
+<div></div>
 _Note that this project is not associated with or endorsed by http://mqtt.org_
 
 ## Intention
