@@ -5,7 +5,7 @@ id. As the intended use of _mqttDB_ is to manage metadata that belongs to MQTT t
 that is described by the document as id.
 
 
-### Create/overwrite a document
+### Create or overwrite a document
 
 To create or overwrite a document with the id `hue/light/livingroom` you have to publish on the topic 
 `db/set/hue/light/livingroom`. The payload has to be a JSON object, e.g. 
