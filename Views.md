@@ -41,6 +41,8 @@ The views are composed in separate worker processes, _mqttDB_ will spawn as many
 
 The map and reduce scripts are executed in a minimal sandbox, so you don't have access to Node.js globals like e.g. `console` or `require`. The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
 
+You can adjust a compromise between memory usage and view composing performance by setting a lower/higher number of worker processes. More workers: faster view composition, less workers: lower memory consumption. See [a few words about _mqttDB_ Performance](Performance) also.
+
 
 # Example Views 
 
