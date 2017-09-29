@@ -17,7 +17,9 @@ If any change on the database happens all views are re-composed, so if you add a
 Besides the possibility to select documents with a map script you can also use the property `filter` to match documents ids to an mqtt-style wildcard. Example payload: 
 `{"filter": "hue/lights/#", "map": "if (this.type === 'color light') return this._id"}`
 
-The views are composed in separate worker processes, _mqttDB_ will spawn as many workers as CPU cores are available. The map and reduce scripts are executed in a minimal sandbox, so you don't have access to Node.js globals like e.g. `console` or `require`. The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
+The views are composed in separate worker processes, _mqttDB_ will spawn as many workers as CPU cores are available by default. 
+
+The map and reduce scripts are executed in a minimal sandbox, so you don't have access to Node.js globals like e.g. `console` or `require`. The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
 
 # Example Views 
 
