@@ -10,5 +10,7 @@
 * [Views](https://github.com/hobbyquaker/mqttDB/wiki/Views)
   * [Example Views](Views#example-views)
 * [Topic Reference](https://github.com/hobbyquaker/mqttDB/wiki/Topics)
+  * [Topics on which mqttDB publishes](https://github.com/hobbyquaker/mqttDB/wiki/Topics#topics-on-which-mqttdb-publishes)
+  * [Topics subscribed by mqttDB](https://github.com/hobbyquaker/mqttDB/wiki/Topics#topics-subscribed-by-mqttdb)
 * [Performance](https://github.com/hobbyquaker/mqttDB/wiki/Performance)
 
