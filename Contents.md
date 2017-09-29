@@ -1,7 +1,5 @@
 [[images/logo.png]]
 
-### Wiki Contents
-
 * [Install](https://github.com/hobbyquaker/mqttDB/wiki/Install)
 * [Command Line Parameters](https://github.com/hobbyquaker/mqttDB/wiki/Command-Line-Parameters)
   * [Connecting to the MQTT Broker](https://github.com/hobbyquaker/mqttDB/wiki/Command-Line-Parameters#connecting-to-the-mqtt-broker)
