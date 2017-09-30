@@ -13,7 +13,7 @@ Views could also be described as something like the counterpart to the `SELECT .
 
 ## Create Views
 
-You can create _views_ that publish an array of objects that match certain criteria by publishing a _map_ function, an optional _reduce_ function and an optional _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you just have to emit it. In the map function `this` refers to the document, the function is then applied to all documents to compose the view. After the _map_ function completed the optional _reduce_ function is called and can work on the result.
+You can create _views_ that publish an array of objects that match certain criteria by publishing a _map_ function, an optional _reduce_ function and an optional _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you just have to emit it. In the map function `this` refers to the document, the function is then applied to all documents to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result.
 
 Example: Publish the payload `{"map": "if (this.type === 'light') emit(this._id)"}` on the topic `db/query/lights` to create a view "lights" that contains the ids of all objects that have a `type` property with the value `light`. 
 As soon as the view is created _mqttDB_ publishes on `db/view/lights`, with the above example this would result in
