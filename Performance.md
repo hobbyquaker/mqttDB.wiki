@@ -1,4 +1,4 @@
-I'm not a database expert, nor do I think that _mqttDB_ as of today scales well. _mqttDB_ handles memory quite inefficient, the whole database is kept in memory in the core and all the worker processes. 
+Neither am I a database expert, nor do I think that _mqttDB_ as of today scales well. _mqttDB_ handles memory quite inefficient, the whole database is kept in memory in the core and all the worker processes. 
 
 A compromise between view composing speed and memory consumption can be made by increasing/decreasing the number of worker processes (see [Command Line Parameters](https://github.com/hobbyquaker/mqttDB/wiki/Command-Line-Parameters)). Keep in mind that it makes no sense to have more workers than (logical) CPU cores, this would not result in a speed-up, this would just consume unnecessary extra memory.
 
