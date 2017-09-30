@@ -1,6 +1,6 @@
 ## What are Views?
 
-With Views you can...
+With views you can...
 
 * Filter the documents in your database to find those relevant for a specific purpose.
 * Extract data from your documents and present it in a specific order.
@@ -46,7 +46,7 @@ You can adjust a compromise between memory usage and view composing performance 
 
 # Example Views 
 
-These examples operate on the Data created by [create-example-data.js](../tree/master/test/create-example-data.js)
+These examples operate on data created by [create-example-data.js](../tree/master/test/create-example-data.js).
 
 ## Get all moons and their planet in alphabetical order
 
