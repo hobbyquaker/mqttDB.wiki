@@ -6,6 +6,4 @@ Due to the fact that _mqttDB_ publishes all documents and views as retained MQTT
 
 Furthermore you should take care that your database clients only subscribe the topics they really need, it should be well considered if it's really needed to subscribe to `db/doc/#`. A better approach could possibly be to create views that contains the ids of needed documents for a specific client, let the client first subscribe to that view and then subscribe only to the documents that are specified by the view.
 
-**TL;DR**
-
-_mqttDB_ can under circumstances put significant load on your MQTT broker and consumes a multiple of the database size memory.
+**TL;DR** _mqttDB_ can under circumstances put significant load on your MQTT broker and has a memory consumption that is a multiple of the database size.
