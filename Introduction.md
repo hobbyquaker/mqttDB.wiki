@@ -22,7 +22,7 @@ To be able to e.g. automatically create a user interface for these devices the n
 The main difference to other databases is that a client does not have to explicitly query for documents or views, the client just subscribes to the documents/views that are of interest and any updates of these documents and views are published to MQTT by _mqttDB_ and reach the clients in the usual MQTT "push manner".
 
 
-## Everything fine? No downsides with that approach? Should I use _mqttDB_?
+## Everything fine? No downsides with that approach? 
 
 Uhm. Depends. See the [Section Performance](Performance). 
 
