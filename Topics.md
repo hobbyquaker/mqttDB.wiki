@@ -32,7 +32,7 @@ Extend a document (overwrite only given properties of the document). Payload has
 
 #### `db/prop/<document-id>`
 
-Set/create/delete document properties. Examples Payloads:
+Set/overwrite, create or delete document properties. Examples Payloads:
 
 * `{"method":"set", "prop": "name", "val": "new name!"}`
 * `{"method":"create", "prop": "name", "val": "new name!"}`
