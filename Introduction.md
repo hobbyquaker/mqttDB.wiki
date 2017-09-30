@@ -20,3 +20,8 @@ To be able to e.g. automatically create a user interface for these devices the n
 ## What is special about mqttDB?
 
 The main difference to other databases is that a client does not have to explicitly query for documents or views, the client just subscribes to the documents/views that are of interest and any updates of these documents and views are published to MQTT by _mqttDB_ and reach the clients in the usual MQTT "push manner".
+
+
+## Everything fine? No downsides with that approach?
+
+Uhm. Depends. Due to the fact that _mqttDB_ just uses retained MQTT messages to publish all documents and views you have to be aware that this might put high load and memory consumption on your MQTT broker. Also _mqttDB_ itself isn't really efficient, see the [Section Performance](Performance) also. _mqttDB_ isn't designed for storing gigabytes of data or millions of documents, so you have to find out yourself if it delivers sufficient performance for your use case.
