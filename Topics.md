@@ -10,11 +10,11 @@ Publishes `1` when _mqttDB_ is started and connected to the broker, publishes `2
 
 Publishes the database revision. This is just a number that gets incremented every time a document was created, modified or deleted.
 
-#### `db/doc/<id>`
+#### `db/doc/<document-id>`
 
 All documents are published retained on these topics. Payload is usually a JSON object, in case of a deleted document it's an empty string.
 
-#### `db/view/<id>`
+#### `db/view/<view-id>`
 
 All views are published retained on these topics. Payload is usually a JSON object, in case of a deleted view it's an empty string.
 
@@ -22,15 +22,15 @@ All views are published retained on these topics. Payload is usually a JSON obje
 
 On the following topics you should _not_ publish with the retain flag.
 
-#### `db/set/<id>`
+#### `db/set/<document-id>`
 
 Create, overwrite or delete a document. Payload has to be a JSON object or - for deletion - an empty string.
 
-#### `db/extend/<id>`
+#### `db/extend/<document-id>`
 
 Extend a document (overwrite only given properties of the document). Payload has to be a JSON object.
 
-#### `db/prop/<id>`
+#### `db/prop/<document-id>`
 
 Set/create/delete document properties. Examples Payloads:
 
@@ -42,7 +42,7 @@ You can use dot-Notation for `prop` to access nested properties.
 
 In contrast to the `set` method `create` won't overwrite existing properties.
 
-#### `db/query/<id>`
+#### `db/query/<view-id>`
 
 Create, overwrite or delete a view. 
 
