@@ -1,5 +1,7 @@
 ## Topics on which _mqttDB_ publishes
 
+All these topics are published retained by _mqttDB_.
+
 #### `db/connected`
 
 Publishes `1` when _mqttDB_ is started and publishes `2` when all documents are published.
@@ -17,6 +19,8 @@ All documents are published retained on these topics. Payload is always JSON.
 All views are published retained on these topics. Payload is always JSON.
 
 ## Topics subscribed by _mqttDB_
+
+On the following topics you should _not_ publish with the retain flag.
 
 #### `db/set/<id>`
 
