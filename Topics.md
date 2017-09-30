@@ -20,7 +20,7 @@ All views are published retained on these topics. Payload is usually a JSON obje
 
 ## Topics subscribed by _mqttDB_
 
-On the following topics client must _not_ publish with the retain flag set to true.
+On the following topics clients must _not_ publish with the retain flag set to true. Clients should check the `db/connected` topic before publishing on these topics (see above).
 
 #### `db/set/<document-id>`
 
