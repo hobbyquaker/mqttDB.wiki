@@ -26,9 +26,9 @@ Via the topic `db/prop/<document-id>` you have the possibility to set, create or
 
 Examples Payloads:
 
-{"method":"set", "prop": "name", "val": "new name!"}
-{"method":"create", "prop": "name", "val": "new name!"}
-{"method":"del", "prop": "name"}
+* `{"method":"set", "prop": "name", "val": "new name!"}`
+* `{"method":"create", "prop": "name", "val": "start name!"}`
+* `{"method":"del", "prop": "name"}`
 
 You can use dot-Notation for prop to access nested properties.
 
