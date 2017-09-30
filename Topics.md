@@ -12,11 +12,11 @@ Publishes the database revision. This is just a number that gets incremented eve
 
 #### `db/doc/<id>`
 
-All documents are published retained on these topics. Payload is always JSON.
+All documents are published retained on these topics. Payload is usually a JSON object, in case of a deleted document it's an empty string.
 
 #### `db/view/<id>`
 
-All views are published retained on these topics. Payload is always JSON.
+All views are published retained on these topics. Payload is usually a JSON object, in case of a deleted view it's an empty string.
 
 ## Topics subscribed by _mqttDB_
 
