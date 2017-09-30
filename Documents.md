@@ -31,7 +31,9 @@ Examples Payloads:
   In contrast to the `set` method `create` won't overwrite existing properties.
 * `{"method":"del", "prop": "name"}`
 
-You can use dot-Notation for prop to access nested properties. Dots in the property name and the backslash have to be escaped by backslash. Example:
+#### Property dot notation
+
+You can use dot notation for prop to access nested properties. Dots in the property name and the backslash have to be escaped by backslash. Example:
 ```Javascript
 {
   "prop1": {
