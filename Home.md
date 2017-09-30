@@ -12,6 +12,7 @@
   * [Create or Overwrite Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents#create-or-overwrite-a-document)
   * [Extend Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents#extend-a-document)
   * [Delete Documents](https://github.com/hobbyquaker/mqttDB/wiki/Documents#deletion-of-documents)
+  * [Property Access](https://github.com/hobbyquaker/mqttDB/wiki/Documents#property-access)
   * [Internal Properties](https://github.com/hobbyquaker/mqttDB/wiki/Documents#internal-properties)
 * [Views](https://github.com/hobbyquaker/mqttDB/wiki/Views)
   * [What are Views?](https://github.com/hobbyquaker/mqttDB/wiki/Views#what-are-views)
