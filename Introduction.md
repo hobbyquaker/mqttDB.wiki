@@ -1,10 +1,13 @@
 <img align="left" src="https://raw.githubusercontent.com/wiki/hobbyquaker/mqttDB/images/logo.png">
 
-This is a NoSQL Database, to be precise: a JSON Document Store with MQTT interface, CouchDB/MapReduce inspired Views, implemented in Node.js. (Yeah, Buzzword Bingo! 🤠)
+This is a NoSQL Database, to be precise: a JSON Document Store with MQTT interface, CouchDB/MapReduce inspired Views, 
+implemented in Node.js. (Yeah, Buzzword Bingo! 🤠)
 
 ---
 
-You can create and modify documents by publishing JSON payloads to MQTT and receive document changes by simply subscribing to certain topics. You can create views by defining map and reduce functions in Javascript and filter documents with MQTT wildcards.
+You can create and modify documents by publishing JSON payloads to MQTT and receive document changes by simply 
+subscribing to certain topics. You can create views by defining map and reduce functions and filter document ids with 
+MQTT style wildcards.
 
 _Note that this project is not associated with or endorsed by http://mqtt.org_
 
