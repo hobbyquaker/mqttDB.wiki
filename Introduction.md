@@ -24,4 +24,4 @@ The main difference to other databases is that a client does not have to explici
 
 ## Everything fine? No downsides with that approach?
 
-Uhm. Depends. Due to the fact that _mqttDB_ just uses retained MQTT messages to publish all documents and views you have to be aware that this might put high load and memory consumption on your MQTT broker. Also _mqttDB_ itself isn't really efficient, see the [Section Performance](Performance) also. _mqttDB_ isn't designed for storing gigabytes of data or millions of documents, so you have to find out yourself if it delivers sufficient performance for your use case.
+Uhm. Depends. Due to the fact that _mqttDB_ just uses retained MQTT messages to publish all documents and views you have to be aware that this might put high load and memory consumption on your MQTT broker. Also _mqttDB_ itself isn't really efficient, see the [Section Performance](Performance) also. _mqttDB_ isn't designed for storing gigabytes of data or millions of documents, I had a few thousand documents in mind that are rarely changing. You should find out for yourself if it can deliver sufficient performance for your use case.
