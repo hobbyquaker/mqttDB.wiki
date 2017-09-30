@@ -18,6 +18,12 @@ See [Detailed View Examples](View-Examples).
 
 Beside the possibility to select documents with a map script you can also use the property `filter` to pre-filter documents through a MQTT wildcard match on their id. Example payload for a view that includes only documents with ids starting with `hue/lights`: `{"filter": "hue/lights/#", "map": "return this._id"}`
 
+## Javascript
+
+The _map_ and _reduce_ scripts are executed in a sandbox, so you don't have access to Node.js globals like e.g. `require`, `process` or `console`. Besides the `emit` function the sandbox provides an `api` object with a few functions that are mainly intended for internal use, but can also be used by the _map_ and _reduce_ scripts. See the [Sandbox Documentation](Sandbox).
+
+The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
+
 
 ## Delete Views
 
@@ -29,8 +35,6 @@ You can delete a view by publishing an empty string on `db/query/<view-id>`.
 On every change in the database all views are re-composed and _mqttDB_ will publish the updated views. 
 
 The views are composed in separate worker processes, _mqttDB_ will by default spawn as many workers as CPU cores are available. 
-
-The map and reduce scripts are executed in a minimal sandbox, so you don't have access to Node.js globals like e.g. `console` or `require`. The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
 
 You can adjust a compromise between memory usage and view composing performance by setting a lower/higher number of worker processes. More workers: faster view composition, less workers: lower memory consumption. See [a few words about _mqttDB_ Performance](Performance) also.
 
