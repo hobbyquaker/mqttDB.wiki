@@ -1,6 +1,6 @@
 I'm not a database expert, nor do I think that _mqttDB_ as of today scales well. _mqttDB_ handles memory quite inefficient, the whole database is kept in memory in the core and all the worker processes. A compromise between view composing speed and memory consumption can be made by increasing/decreasing the number of worker processes (see [Command Line Parameters](https://github.com/hobbyquaker/mqttDB/wiki/Command-Line-Parameters)).
 
-_mqttDB_ wasn't designed for storing gigabytes of data, millions of frequently changing documents or thousands of views. The concept was made with a couple of dozen views and a few thousand rarely changing documents of small size in mind. You should find out for yourself if it can deliver sufficient performance for your use case.
+_mqttDB_ wasn't designed for storing gigabytes of data, millions of frequently changing documents or thousands of views. The concept was made with a couple of dozen views and a few thousand rarely changing small sized documents in mind. You should find out for yourself if it can deliver sufficient performance for your use case.
 
 Due to the fact that _mqttDB_ publishes all documents and views as retained MQTT messages, you have to be aware that this might - depending on the amount/size of documents/views and the subscription count - put significant load on your MQTT broker and raise it's memory consumption. 
 
