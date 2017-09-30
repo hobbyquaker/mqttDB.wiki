@@ -1,0 +1,1 @@
+_mqttDB_ (c) 2017 Sebastian Raff. [License](https://raw.githubusercontent.com/hobbyquaker/mqttDB/master/LICENSE)
