@@ -4,7 +4,7 @@ This is a NoSQL Database, to be precise: a JSON Document Store with MQTT interfa
 
 ---
 
-It's intended to be used as a database for storing metadata in systems that use MQTT as message bus, I'm using it in conjunction with mqtt-smarthome, but I think it could be useful in other MQTT based environments also.
+It's intended to be used as a database for storing metadata in systems that use MQTT as message bus, I'm using it in conjunction with [mqtt-smarthome](https://github.com/mqtt-smarthome/mqtt-smarthome), but I think it could be useful in other MQTT based environments also.
 
 You can create and modify documents by publishing JSON payloads to MQTT and receive document changes by simply subscribing to certain topics. You can create views by defining map and reduce functions in Javascript and filter documents with MQTT wildcards.
 
