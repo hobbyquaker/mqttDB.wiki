@@ -37,7 +37,7 @@ scripts.
     * [.forEachDocument(callback)](#api.forEachDocument)
     * [.getDocument(id)](#api.getDocument) ⇒ <code>object</code>
     * [.getProp(document, property)](#api.getProp) ⇒ <code>\*</code>
-    * [.mqttWildcard(id, pattern)](#api.mqttWildcard) ⇒ <code>array</code> \| <code>undefined</code>
+    * [.mqttWildcard(id, pattern)](#api.mqttWildcard) ⇒ <code>array</code> \| <code>null</code>
 
 <a name="api.forEachDocument"></a>
 
@@ -78,7 +78,7 @@ get a properties value
 
 <a name="api.mqttWildcard"></a>
 
-### api.mqttWildcard(id, pattern) ⇒ <code>array</code> \| <code>undefined</code>
+### api.mqttWildcard(id, pattern) ⇒ <code>array</code> \| <code>null</code>
 match a string against a MQTT wildcard pattern
 
 **Kind**: static method of [<code>api</code>](#api)  
