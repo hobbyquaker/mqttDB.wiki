@@ -1,6 +1,6 @@
 ## Topics on which _mqttDB_ publishes
 
-All these topics are published retained by _mqttDB_.
+All these topics are published with retain flag set to true by _mqttDB_.
 
 #### `db/connected`
 
@@ -20,7 +20,7 @@ All views are published retained on these topics. Payload is usually a JSON obje
 
 ## Topics subscribed by _mqttDB_
 
-On the following topics you should _not_ publish with the retain flag.
+On the following topics client must _not_ publish with the retain flag set to true.
 
 #### `db/set/<document-id>`
 
