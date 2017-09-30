@@ -18,7 +18,7 @@ I built a lot of MQTT interfaces - let's call them _xy2mqtt_ - following the [mq
 
 To be able to e.g. automatically create a user interface for these devices the need for some metadata arose, the system has to know which devices exist, what they can do, if they belong to some room, which ui controls can be used to control them, on which topics they are publishing/subscribing and what payloads and values they expect. This metadata has to be stored somewhere, this is where _mqttDB_ comes in. 
 
-Because I didn't want to enlarge the _xy2mqtt_ daemons by implementing another extra protocol for the database, I decided to just stick to MQTT. I think this approach is more simplistic and convenient for me and fits better to the [mqtt-smarthome](https://github.com/mqtt-smarthome/mqtt-smarthome) concept where MQTT is the one and only message bus that connects everything. 
+Because I didn't want to enlarge the _xy2mqtt_ services by implementing another extra protocol for the database, I decided to just stick to MQTT. I think this approach is more simplistic and convenient for me and fits better to the [mqtt-smarthome](https://github.com/mqtt-smarthome/mqtt-smarthome) concept where MQTT is the one and only message bus that connects everything. 
 
 Last but not least this project serves also an educational purpose and gives me fun, I like to try out and learn new things. 🤓
 
