@@ -37,7 +37,7 @@ You can delete a view by publishing an empty string on `db/query/<view-id>`.
 
 If any change on the database happens all views are re-composed, so - continuing the above example - if you add another document with `"type": "light"` _mqttDB_ will immediately re-compose all views and then publish the updated views with the new member. 
 
-The views are composed in separate worker processes, _mqttDB_ will spawn as many workers as CPU cores are available by default. 
+The views are composed in separate worker processes, _mqttDB_ will by default spawn as many workers as CPU cores are available. 
 
 The map and reduce scripts are executed in a minimal sandbox, so you don't have access to Node.js globals like e.g. `console` or `require`. The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
 
