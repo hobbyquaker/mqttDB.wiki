@@ -4,7 +4,7 @@ All these topics are published retained by _mqttDB_.
 
 #### `db/connected`
 
-Publishes `1` when _mqttDB_ is started and publishes `2` when all documents are published.
+Publishes `1` when _mqttDB_ is started and publishes `2` when all documents are published. Is set to `0` by last will testament when _mqttDB_ is disconnected from the broker.
 
 #### `db/rev`
 
