@@ -13,6 +13,13 @@
 </dd>
 </dl>
 
+## Typedefs
+
+<dl>
+<dt><a href="#forEachDocumentCallback">forEachDocumentCallback</a> : <code>function</code></dt>
+<dd></dd>
+</dl>
+
 <a name="api"></a>
 
 ## api
@@ -21,7 +28,7 @@
 * [api](#api)
     * [.forEachDocument(callback)](#api.forEachDocument)
     * [.getDocument(id)](#api.getDocument) ⇒ <code>object</code>
-    * [.getProp(document, property)](#api.getProp) ⇒ <code>mixed</code>
+    * [.getProp(document, property)](#api.getProp) ⇒ <code>\*</code>
     * [.mqttWildcard(id, pattern)](#api.mqttWildcard) ⇒ <code>array</code> \| <code>undefined</code>
 
 <a name="api.forEachDocument"></a>
@@ -33,7 +40,7 @@ executes a provided function once for each document.
 
 | Param | Type |
 | --- | --- |
-| callback | <code>function</code> | 
+| callback | [<code>forEachDocumentCallback</code>](#forEachDocumentCallback) | 
 
 <a name="api.getDocument"></a>
 
@@ -41,17 +48,19 @@ executes a provided function once for each document.
 get a document by id
 
 **Kind**: static method of [<code>api</code>](#api)  
+**Returns**: <code>object</code> - the document  
 
-| Param | Type |
-| --- | --- |
-| id | <code>string</code> | 
+| Param | Type | Description |
+| --- | --- | --- |
+| id | <code>string</code> | a document id |
 
 <a name="api.getProp"></a>
 
-### api.getProp(document, property) ⇒ <code>mixed</code>
+### api.getProp(document, property) ⇒ <code>\*</code>
 get a properties value
 
 **Kind**: static method of [<code>api</code>](#api)  
+**Returns**: <code>\*</code> - the properties value or undefined  
 **See**: [obj-ease documentation](https://github.com/hobbyquaker/obj-ease#getprop)  
 
 | Param | Type |
@@ -82,4 +91,13 @@ push an item to the result array
 | Param | Type |
 | --- | --- |
 | item | <code>\*</code> | 
+
+<a name="forEachDocumentCallback"></a>
+
+## forEachDocumentCallback : <code>function</code>
+**Kind**: global typedef  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| id | <code>string</code> | the id of the current document |
 
