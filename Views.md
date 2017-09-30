@@ -12,11 +12,11 @@ This is loosely inspired by [CouchDB](http://couchdb.apache.org/) and [MapReduce
 
 ## Create Views
 
-You can create _views_ that publish an array of objects that match certain criteria by publishing a _map_ function body, an optional _reduce_ function nody and an optional MQTT wildcard _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
+_Views_ are created by publishing a JSON object containing a _map_ function body, an optional _reduce_ function body and an optional MQTT wildcard _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
 
 See [Detailed View Examples](View-Examples).
 
-Beside the possibility to select documents with a map script you can also use the property `filter` to match documents ids to an MQTT wildcard. Example payload for a view that includes only documents with an id starting with `hue/lights`: `{"filter": "hue/lights/#", "map": "return this._id"}`
+Beside the possibility to select documents with a map script you can also use the property `filter` to pre-filter documents through a MQTT wildcard match on their id. Example payload for a view that includes only documents with ids starting with `hue/lights`: `{"filter": "hue/lights/#", "map": "return this._id"}`
 
 
 ## Delete Views
@@ -26,7 +26,7 @@ You can delete a view by publishing an empty string on `db/query/<view-id>`.
 
 ## How Views are Composed
 
-If any change on the database happens all views are re-composed, so - continuing the above example - if you add another document with `"type": "light"` _mqttDB_ will immediately re-compose all views and then publish the updated views with the new member. 
+On every change in the database all views are re-composed and _mqttDB_ will publish the updated views. 
 
 The views are composed in separate worker processes, _mqttDB_ will by default spawn as many workers as CPU cores are available. 
 
