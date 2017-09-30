@@ -42,7 +42,9 @@ scripts.
 <a name="api.forEachDocument"></a>
 
 ### api.forEachDocument(callback)
-executes a provided function once for each document. Do not use this function inside a map-script, that would result in O(n²) complexity and ruin view composition performance.
+executes a provided function once for each document. I advise against using this
+function inside a map script, that would result in O(n²) complexity and could ruin view
+composition performance. Instead you should use it in the reduce script.
 
 **Kind**: static method of [<code>api</code>](#api)  
 
