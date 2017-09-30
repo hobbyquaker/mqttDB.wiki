@@ -42,7 +42,7 @@ scripts.
 <a name="api.forEachDocument"></a>
 
 ### api.forEachDocument(callback)
-executes a provided function once for each document.
+executes a provided function once for each document. Do not use this function inside a map-script, that would result in O(n²) complexity and ruin view composition performance.
 
 **Kind**: static method of [<code>api</code>](#api)  
 
