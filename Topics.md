@@ -4,7 +4,7 @@ All these topics are published retained by _mqttDB_.
 
 #### `db/connected`
 
-Publishes `1` when _mqttDB_ is started and connected to the broker, publishes `2` when all documents and views are initially published, publishes `0` by last will testament when _mqttDB_ is disconnected from the broker.
+Publishes `1` when _mqttDB_ is started and connected to the broker, publishes `2` when all documents and views are initially published, publishes `0` by last will testament when _mqttDB_ is disconnected from the broker. Clients that modify documents or views should subscribe to this topic and be aware that no changes can be carried out when the payload is `0`.
 
 #### `db/rev`
 
