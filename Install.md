@@ -9,4 +9,4 @@ To run _mqttDB_ in background and start it on system boot I suggest to use the p
 
 ---
 
-Proceed to [Command Line Parameters](https://github.com/hobbyquaker/mqttDB/wiki/Command-Line-Parameters)
+Proceed to [Command Line Parameters](https://github.com/hobbyquaker/mqttDB/wiki/Command-Line-Parameters).
