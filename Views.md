@@ -4,6 +4,7 @@ With views you can...
 
 * Filter the documents in your database to find those relevant for a specific purpose.
 * Extract data from your documents and present it in a specific order.
+* Building indexes to find documents by any value or structure that resides in them.
 * Make all sorts of calculations on the data in your documents.
 
 This is loosely inspired by [CouchDB](http://couchdb.apache.org/) and [MapReduce](https://en.wikipedia.org/wiki/MapReduce), but this is _not_ a _"real"_ MapReduce implementation - we're _not_ talking about "Big Data" here.
