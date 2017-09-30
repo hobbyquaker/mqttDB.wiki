@@ -10,21 +10,21 @@ Publishes the database revision number.
 
 #### `db/doc/<id>`
 
-All documents are published retained on these topics.
+All documents are published retained on these topics. Payload is always JSON.
 
 #### `db/view/<id>`
 
-All views are published retained on these topics.
+All views are published retained on these topics. Payload is always JSON.
 
 ## Topics subscribed by _mqttDB_
 
 #### `db/set/<id>`
 
-Create, overwrite or delete a document. Payload has to be a JSON object, for deletion just publish an empty string.
+Create, overwrite or delete a document. Payload has to be a JSON object or - for deletion - an empty string.
 
 #### `db/extend/<id>`
 
-Extend a document (overwrite only given properties of the document).
+Extend a document (overwrite only given properties of the document). Payload has to be a JSON object.
 
 #### `db/prop/<id>`
 
@@ -40,4 +40,8 @@ In contrast to the `set` method `create` won't overwrite existing properties.
 
 #### `db/query/<id>`
 
-Create, overwrite or delete a view. Use an empty string payload to delete a view.
+Create, overwrite or delete a view. 
+
+Payload has to be a JSON object with a mandatory `map` attribute and the optional attributes `reduce` and `filter`. Use an empty string payload to delete a view. 
+
+See [Views](Views) for an in-depth description on how to work with views.
