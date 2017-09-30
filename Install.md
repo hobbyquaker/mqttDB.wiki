@@ -1,6 +1,6 @@
 Prerequisites: [Node.js](https://nodejs.org) >= `v6.0.0` - I recommend using https://github.com/tj/n to install Node.js.
 
-`$ npm install -g mqttdb`
+`$ sudo npm install -g mqttdb`
 
 _Should_ work on Windows also, but is only tested on Linux and macOS until now.
 
