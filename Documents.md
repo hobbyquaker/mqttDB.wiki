@@ -27,12 +27,24 @@ Via the topic `db/prop/<document-id>` you have the possibility to set, create or
 Examples Payloads:
 
 * `{"method":"set", "prop": "name", "val": "new name!"}`
-* `{"method":"create", "prop": "name", "val": "start name!"}`
+* `{"method":"create", "prop": "name", "val": "start name!"}`   
+  In contrast to the `set` method `create` won't overwrite existing properties.
 * `{"method":"del", "prop": "name"}`
 
-You can use dot-Notation for prop to access nested properties.
+#### Property dot notation
 
-In contrast to the `set` method `create` won't overwrite existing properties.
+You can use dot notation for `prop` to access nested properties. Dots in the property name and the backslash have to be escaped by backslash. Example:
+```Javascript
+{
+  "prop1": {
+    "nested-prop": 1
+  },
+  "prop.with.dots.in.name": 2
+}
+```
+* To access `nested-prop` use `prop: "prop1.nested-prop"`.
+* To access `prop.with.dots.in.name` use `prop: "prop\.with\.dots\.in\.name"`.
+
 
 ### Internal properties
 
