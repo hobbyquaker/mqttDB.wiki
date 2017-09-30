@@ -12,20 +12,12 @@ This is loosely inspired by [CouchDB](http://couchdb.apache.org/) and [MapReduce
 
 ## Create Views
 
-You can create _views_ that publish an array of objects that match certain criteria by publishing a _map_ function, an optional _reduce_ function and an optional _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you just have to emit it. In the map function `this` refers to the document, the function is then applied to all documents to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result.
+You can create _views_ that publish an array of objects that match certain criteria by publishing a _map_ function body, an optional _reduce_ function nody and an optional MQTT wildcard _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
 
-Example: Publish the payload `{"map": "if (this.type === 'light') emit(this._id)"}` on the topic `db/query/lights` to create a view "lights" that contains the ids of all objects that have a `type` property with the value `light`. 
-As soon as the view is created _mqttDB_ publishes on `db/view/lights`, with the above example this would result in
-following payload:
-```json
-{
-  "result": ["hue/light/livingroom"],
-  "length": 1,
-  "_rev": 0
-}
-```
-Beside the possibility to select documents with a map script you can also use the property `filter` to match documents ids to an mqtt-style wildcard. Example payload: 
-`{"filter": "hue/lights/#", "map": "if (this.type === 'color light') return this._id"}`
+See [Detailed View Examples](View-Examples).
+
+Beside the possibility to select documents with a map script you can also use the property `filter` to match documents ids to an MQTT wildcard. Example payload for a view that includes only documents with an id starting with `hue/lights`: `{"filter": "hue/lights/#", "map": "return this._id"}`
+
 
 ## Delete Views
 
