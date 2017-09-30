@@ -40,7 +40,7 @@ You can use dot-Notation for prop to access nested properties. Dots in the prope
   "prop.with.dots.in.name": 2
 }
 ```
-* To access `nested-prop` use `prop: "prop1.nested.prop"`.
+* To access `nested-prop` use `prop: "prop1.nested-prop"`.
 * To access `prop.with.dots.in.name` use `prop: "prop\.with\.dots\.in\.name"`.
 
 
