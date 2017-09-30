@@ -20,7 +20,7 @@ By publishing to `db/extend/<document-id>` the payload gets merged with the cont
 
 To delete the document from the previous example just publish an empty string payload on `db/set/hue/lights/livingroom`. 
 
-### Properties Access
+### Property Access
 
 Via the topic `db/prop/<document-id>` you have the possibility to set, create or delete particular properties of a document. The payload has to be a JSON object with the attributes `method`, `prop`, and `val`.
 
