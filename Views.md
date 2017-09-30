@@ -20,7 +20,9 @@ Beside the possibility to select documents with a map script you can also use th
 
 ## Javascript
 
-The _map_ and _reduce_ scripts are executed in a sandbox, so you don't have access to Node.js globals like e.g. `require`, `process` or `console`. Besides the `emit` function the sandbox provides an `api` object with a few functions that are mainly intended for internal use, but can also be used by the _map_ and _reduce_ scripts. See the [Sandbox Documentation](Sandbox).
+The _map_ and _reduce_ scripts are executed in a sandbox, so you don't have access to Node.js globals like e.g. `require`, `process` or `console`. 
+
+Besides the `emit()` function the sandbox also provides an `api` object containing a few functions that can also be used by the _map_ and _reduce_ scripts. See the [Sandbox Documentation](Sandbox).
 
 The documents in the workers are frozen, so no change on the database contents is possible by the map and reduce scripts.
 
