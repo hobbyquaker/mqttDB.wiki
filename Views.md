@@ -12,7 +12,7 @@ This is loosely inspired by [CouchDB](http://couchdb.apache.org/) and [MapReduce
 
 ## Create Views
 
-_Views_ are created by publishing a JSON object containing a _map_ function body, an optional _reduce_ function body and an optional MQTT wildcard _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
+_Views_ are created by publishing a JSON object containing a _map_ function body, an optional _reduce_ function body and an optional MQTT wildcard _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit()` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
 
 See [Detailed View Examples](View-Examples).
 
