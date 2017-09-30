@@ -8,7 +8,7 @@ Publishes `1` when _mqttDB_ is started and publishes `2` when all documents are 
 
 #### `db/rev`
 
-Publishes the database revision number.
+Publishes the database revision. This is just a number that gets incremented every time a document was created, modified or deleted.
 
 #### `db/doc/<id>`
 
