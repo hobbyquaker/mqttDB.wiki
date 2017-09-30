@@ -1,4 +1,4 @@
-_mqttDB_ offers a simple web based user interface, intended for debugging and testing, you can reach it on `http://<hostname>:8092`.
+_mqttDB_ offers a simple web based user interface, intended for debugging and testing, you can reach it on `http://<hostname>:8092` by default.
 
 With the WebUI documents and views can be created, deleted and edited, just try it out, should be quite self-explaining.
 
