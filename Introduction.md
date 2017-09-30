@@ -26,5 +26,6 @@ The main difference to other databases is that a client does not have to explici
 
 Uhm. Depends. See the [Section Performance](Performance). 
 
+---
 
-
+Proceed to [Install](https://github.com/hobbyquaker/mqttDB/wiki/Install).
