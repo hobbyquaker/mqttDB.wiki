@@ -20,7 +20,7 @@ Beside the possibility to select documents with a map script you can also use th
 
 ## Javascript
 
-The _map_ and _reduce_ scripts are executed in a sandbox, so you don't have access to Node.js globals like e.g. `require`, `process` or `console`. 
+The _map_ and _reduce_ scripts are executed in a sandbox, so you don't have access to Node.js globals like e.g. `require`, `process` or `console`. Apart from that you can use all Javascript features that Node.js provides.
 
 Besides the `emit()` function the sandbox also provides an `api` object containing a few functions that can also be used by the _map_ and _reduce_ scripts. See the [Sandbox Documentation](Sandbox).
 
