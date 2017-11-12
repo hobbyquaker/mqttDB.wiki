@@ -20,7 +20,9 @@ Options:
 
 ## Connecting to the MQTT Broker
 
-You can also connect to the MQTT Broker via Websocket and/or use TLS, authentication is supported by the `--url` parameter as well. Use e.g `mqtts://user:password@192.168.2.200:1884` for a MQTT over TLS connection. For Websockets use `ws://` respectively `wss://` as protocol.
+You can also connect to the MQTT Broker via Websocket and/or use TLS, authentication is supported by the `--url` 
+parameter as well. Use e.g `mqtts://user:password@192.168.2.200:1884` for a MQTT over TLS connection. For Websockets 
+use `ws://` respectively `wss://` as protocol.
 
 ---
 
