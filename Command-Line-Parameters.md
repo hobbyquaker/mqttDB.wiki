@@ -11,6 +11,7 @@ Options:
   -i, --web-interface   web server interface                [default: "0.0.0.0"]
   -x, --web-disable     diable web server
   -w, --workers         number of worker processes                  [default: 4]
+  -r, --retain-disable  disable retained publish of docs and views
   -s, --script-timeout  timeout in milliseconds for map/reduce script execution
                                                                 [default: 10000]
   -h, --help            Show help                                      [boolean]
