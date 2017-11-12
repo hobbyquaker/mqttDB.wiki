@@ -18,6 +18,14 @@ See [Detailed View Examples](View-Examples).
 
 Beside the possibility to select documents with a map script you can also use the property `filter` to pre-filter documents through a MQTT wildcard match on their id. Example payload for a view that includes only documents with ids starting with `hue/lights`: `{"filter": "hue/lights/#", "map": "return this._id"}`
 
+
+### Get a View
+
+By default all views are published with retain flag set to `true`, so you just have to subscribe to `db/view/<view-id>` and you will receive the view.
+
+If you set the `--retain-disable` command line option the views are not published retained, so just subscribing to their topic will deliver you the view only if it changes - but not immediately after subscribing to it. To trigger a publication of a specific view you can then publish to `db/get/view/<view-id>`.
+
+
 ## Javascript
 
 The _map_ and _reduce_ scripts are executed in a sandbox, so you don't have access to Node.js globals like e.g. `require`, `process` or `console`. Apart from that you can use all Javascript features that Node.js provides.

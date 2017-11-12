@@ -22,6 +22,14 @@ All views are published retained on these topics. Payload is usually a JSON obje
 
 On the following topics clients must _not_ publish with the retain flag set to true. Clients should check the `db/connected` topic before publishing on these topics (see above).
 
+#### `db/get/doc/<document-id>`
+
+Trigger a publication of a document. Payload is irrelevant.
+
+#### `db/get/view/<view-id>`
+
+Trigger a publication of a view. Payload is irrelevant.
+
 #### `db/set/<document-id>`
 
 Create, overwrite or delete a document. Payload has to be a JSON object or - for deletion - an empty string.
