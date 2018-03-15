@@ -12,7 +12,7 @@ This is loosely inspired by [CouchDB](http://couchdb.apache.org/) and [MapReduce
 
 ## Create Views
 
-_Views_ are created by publishing a JSON object containing a _map_ function body, an optional _reduce_ function body and an optional MQTT wildcard _filter_ to the `db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit()` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
+_Views_ are created by publishing a JSON object containing a _map_ function body, an optional _reduce_ function body and an optional MQTT wildcard _filter_ to the `$db/query/<view-id>` topic. The map and reduce functions can be any valid Javascript code, if you want to add something to the view you have to call the `emit()` function. In the map function `this` refers to the document, the function is then executed once per document to compose the view. After the _map_ function was applied to all documents the optional _reduce_ function is called and can work on the result. The _reduce_ function gets the result array of the map execution in the variable `result` and has to use the `return` statement.
 
 See [Detailed View Examples](View-Examples).
 
@@ -21,9 +21,9 @@ Beside the possibility to select documents with a map script you can also use th
 
 ### Get a View
 
-By default all views are published with retain flag set to `true`, so you just have to subscribe to `db/view/<view-id>` and you will receive the view.
+By default all views are published with retain flag set to `true`, so you just have to subscribe to `$db/view/<view-id>` and you will receive the view.
 
-If you set the `--retain-disable` command line option the views are not published retained, so just subscribing to their topic will deliver you the view only if it changes - but not immediately after subscribing to it. To trigger a publication of a specific view you can then publish to `db/get/view/<view-id>`.
+If you set the `--retain-disable` command line option the views are not published retained, so just subscribing to their topic will deliver you the view only if it changes - but not immediately after subscribing to it. To trigger a publication of a specific view you can then publish to `$db/get/view/<view-id>`.
 
 
 ## Javascript
@@ -37,7 +37,7 @@ The documents in the workers are frozen, so no change on the database contents i
 
 ## Delete Views
 
-You can delete a view by publishing an empty string on `db/query/<view-id>`.
+You can delete a view by publishing an empty string on `$db/query/<view-id>`.
 
 
 ## How Views are Composed
